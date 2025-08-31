@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|c:\\users\\expert\\desktop\\nimapassesment\\productcrudapp\\productcrudapp\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|solutionrelative:productcrudapp\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|c:\\users\\expert\\desktop\\nimapassesment\\productcrudapp\\productcrudapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|solutionrelative:productcrudapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|c:\\users\\expert\\desktop\\nimapassesment\\productcrudapp\\productcrudapp\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|solutionrelative:productcrudapp\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|c:\\users\\expert\\desktop\\nimapassesment\\productcrudapp\\productcrudapp\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|solutionrelative:productcrudapp\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|c:\\users\\expert\\desktop\\nimapassesment\\productcrudapp\\productcrudapp\\views\\category\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|solutionrelative:productcrudapp\\views\\category\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|c:\\users\\expert\\desktop\\nimapassesment\\productcrudapp\\productcrudapp\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|solutionrelative:productcrudapp\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|c:\\users\\expert\\desktop\\nimapassesment\\productcrudapp\\productcrudapp\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|solutionrelative:productcrudapp\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|c:\\users\\expert\\desktop\\nimapassesment\\productcrudapp\\productcrudapp\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|solutionrelative:productcrudapp\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|c:\\users\\expert\\desktop\\nimapassesment\\productcrudapp\\productcrudapp\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|solutionrelative:productcrudapp\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|c:\\users\\expert\\desktop\\nimapassesment\\productcrudapp\\productcrudapp\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|solutionrelative:productcrudapp\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|c:\\users\\expert\\desktop\\nimapassesment\\productcrudapp\\productcrudapp\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|solutionrelative:productcrudapp\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|c:\\users\\expert\\desktop\\nimapassesment\\productcrudapp\\productcrudapp\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|solutionrelative:productcrudapp\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|c:\\users\\expert\\desktop\\nimapassesment\\productcrudapp\\productcrudapp\\data\\applicationdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|solutionrelative:productcrudapp\\data\\applicationdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|c:\\users\\expert\\desktop\\nimapassesment\\productcrudapp\\productcrudapp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61EDB067-2AF3-4CDC-B465-198F21781DB4}|ProductCrudApp\\ProductCrudApp.csproj|solutionrelative:productcrudapp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "ProductCrudApp\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "ProductCrudApp\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T18:13:58.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProductCrudApp\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ProductCrudApp\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T18:13:51.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProductCrudApp\\Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "ProductCrudApp\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T18:13:48.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Views\\Category\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ProductCrudApp\\Views\\Category\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Views\\Category\\Edit.cshtml",
+              "RelativeToolTip": "ProductCrudApp\\Views\\Category\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T18:13:46.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Views\\Category\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ProductCrudApp\\Views\\Category\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Views\\Category\\Delete.cshtml",
+              "RelativeToolTip": "ProductCrudApp\\Views\\Category\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T18:13:44.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Views\\Category\\Create.cshtml",
+              "RelativeDocumentMoniker": "ProductCrudApp\\Views\\Category\\Create.cshtml",
+              "ToolTip": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Views\\Category\\Create.cshtml",
+              "RelativeToolTip": "ProductCrudApp\\Views\\Category\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T18:13:41.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "ProductCrudApp\\Repositories\\Repository.cs",
+              "ToolTip": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Repositories\\Repository.cs",
+              "RelativeToolTip": "ProductCrudApp\\Repositories\\Repository.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAmwDMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T18:13:15.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "ProductCrudApp\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "ProductCrudApp\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T18:13:13.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Repositories\\IRepository.cs",
+              "RelativeDocumentMoniker": "ProductCrudApp\\Repositories\\IRepository.cs",
+              "ToolTip": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Repositories\\IRepository.cs",
+              "RelativeToolTip": "ProductCrudApp\\Repositories\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T18:12:57.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Repositories\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "ProductCrudApp\\Repositories\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Repositories\\IProductRepository.cs",
+              "RelativeToolTip": "ProductCrudApp\\Repositories\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T18:12:54.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "ProductCrudApp\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Models\\Category.cs",
+              "RelativeToolTip": "ProductCrudApp\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T18:12:50.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Data\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "ProductCrudApp\\Data\\DbSeeder.cs",
+              "ToolTip": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Data\\DbSeeder.cs",
+              "RelativeToolTip": "ProductCrudApp\\Data\\DbSeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T18:12:44.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApplicationDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Data\\ApplicationDbContextFactory.cs",
+              "RelativeDocumentMoniker": "ProductCrudApp\\Data\\ApplicationDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Data\\ApplicationDbContextFactory.cs",
+              "RelativeToolTip": "ProductCrudApp\\Data\\ApplicationDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T18:12:36.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ProductCrudApp\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\EXPERT\\Desktop\\NimapAssesment\\ProductCrudApp\\ProductCrudApp\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ProductCrudApp\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAIwCIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T18:12:16.569Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
